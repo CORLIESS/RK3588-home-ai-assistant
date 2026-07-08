@@ -1,0 +1,43 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/pages/StandbyPage.qml</file>
+        <file>qml/pages/WakePage.qml</file>
+        <file>qml/pages/DevicePage.qml</file>
+        <file>qml/components/FrostedPanel.qml</file>
+        <file>qml/components/SmartSwitch.qml</file>
+        <file>qml/components/TodoItem.qml</file>
+        <file>qml/components/WaveLine.qml</file>
+        <file>qml/components/DeviceTile.qml</file>
+        <file>qml/components/MetricCard.qml</file>
+        <file>qml/components/RoomPlan.qml</file>
+        <file>qml/components/SoftIconButton.qml</file>
+        <file>qml/components/AssetIcon.qml</file>
+        <file>qml/theme/AppTheme.qml</file>
+        <file>qml/theme/qmldir</file>
+        <file>assets/bg_standby.png</file>
+        <file>assets/bg_standby_night.png</file>
+        <file>assets/bg_wake.png</file>
+        <file>assets/bg_device.png</file>
+        <file>assets/home_plan.png</file>
+        <file>assets/ai_orb.png</file>
+        <file>assets/icons/air_conditioner.png</file>
+        <file>assets/icons/air_purifier.png</file>
+        <file>assets/icons/camera.png</file>
+        <file>assets/icons/cloudy.png</file>
+        <file>assets/icons/curtain.png</file>
+        <file>assets/icons/exit.png</file>
+        <file>assets/icons/fan.png</file>
+        <file>assets/icons/home_security.png</file>
+        <file>assets/icons/humidifier.png</file>
+        <file>assets/icons/humidity.png</file>
+        <file>assets/icons/light.png</file>
+        <file>assets/icons/location.png</file>
+        <file>assets/icons/rain.svg</file>
+        <file>assets/icons/settings.png</file>
+        <file>assets/icons/shield.png</file>
+        <file>assets/icons/speaker.png</file>
+        <file>assets/icons/sun.png</file>
+        <file>assets/icons/wifi.png</file>
+    </qresource>
+</RCC>

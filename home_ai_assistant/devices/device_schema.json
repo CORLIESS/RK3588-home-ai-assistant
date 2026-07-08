@@ -1,0 +1,83 @@
+{
+  "livingroom_light": {
+    "name": "客厅照明",
+    "topic": "home/livingroom/light/set",
+    "actions": {
+      "turn_on": {
+        "type": "boolean"
+      },
+      "turn_off": {
+        "type": "boolean"
+      },
+      "set_brightness": {
+        "type": "integer",
+        "min": 1,
+        "max": 100
+      },
+      "set_color_temp": {
+        "type": "enum",
+        "values": [
+          "warm",
+          "neutral",
+          "cool"
+        ]
+      }
+    }
+  },
+  "curtain": {
+    "name": "窗帘",
+    "topic": "home/curtain/set",
+    "actions": {
+      "turn_on": {
+        "type": "boolean"
+      },
+      "turn_off": {
+        "type": "boolean"
+      }
+    }
+  },
+  "fan": {
+    "name": "风扇",
+    "topic": "home/fan/set",
+    "actions": {
+      "turn_on": {
+        "type": "boolean"
+      },
+      "turn_off": {
+        "type": "boolean"
+      }
+    }
+  },
+  "ambient_light": {
+    "name": "氛围灯",
+    "topic": "home/ambient/light/set",
+    "actions": {
+      "turn_on": {
+        "type": "boolean"
+      },
+      "turn_off": {
+        "type": "boolean"
+      },
+      "set_mode": {
+        "type": "enum",
+        "values": [
+          "quiet",
+          "dynamic",
+          "cool"
+        ]
+      }
+    }
+  },
+  "speaker": {
+    "name": "音响",
+    "topic": "home/speaker/set",
+    "actions": {
+      "turn_on": {
+        "type": "boolean"
+      },
+      "turn_off": {
+        "type": "boolean"
+      }
+    }
+  }
+}

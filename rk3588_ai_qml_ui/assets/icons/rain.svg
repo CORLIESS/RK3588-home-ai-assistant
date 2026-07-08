@@ -1,0 +1,17 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cloud" x1="22" y1="34" x2="104" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e7edf3"/>
+    </linearGradient>
+    <linearGradient id="rain" x1="0" y1="70" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8ec9ff"/>
+      <stop offset="1" stop-color="#4d9fe8"/>
+    </linearGradient>
+  </defs>
+  <path d="M39 84h53c13 0 23-9 23-21 0-11-9-20-20-20-2 0-4 0-6 1C84 32 73 24 60 24 43 24 29 36 27 53 18 56 12 64 12 73c0 12 11 21 27 21z"
+        fill="url(#cloud)" stroke="#c5d0d8" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M42 95l-9 18" stroke="url(#rain)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M64 96l-9 19" stroke="url(#rain)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M87 95l-9 18" stroke="url(#rain)" stroke-width="7" stroke-linecap="round"/>
+</svg>

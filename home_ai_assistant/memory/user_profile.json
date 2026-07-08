@@ -1,0 +1,8 @@
+{
+  "assistant_name": "小智",
+  "wake_words": [
+    "小智"
+  ],
+  "user_name": "",
+  "conversation_history": []
+}
